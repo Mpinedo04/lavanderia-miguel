@@ -60,9 +60,7 @@ lavanderia-miguel/
 │   │   ├── pet-washer.svg                  # Ilustración lavadora para mascotas
 │   │   ├── rayo-washing-brand-mark.svg     # Logotipo/isotipo vectorial de la marca
 │   │   └── washing-machine.svg             # Ilustración interactiva lavadora estándar
-│   └── real/                               # Fotografías y cartelería del local
-│       ├── rayo-washing-cartel-horario.*   # Cartel de horarios (JPG / WebP)
-│       ├── rayo-washing-cartel-precios.*   # Cartel de tarifas oficiales (JPG / WebP)
+│   └── real/                               # Fotografías del local
 │       └── reforma-*.webp                  # Reportaje fotográfico del local reformado
 ├── index.html                              # Página principal (Single Page Application)
 ├── aviso-legal.html                        # Página de aviso legal e información societaria

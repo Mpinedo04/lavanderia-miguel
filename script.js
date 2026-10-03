@@ -16,7 +16,7 @@ const galleryMore = document.querySelector("[data-gallery-more]");
 const galleryMoreToggle = document.querySelector(".gallery-more-toggle");
 const renovationGallery = document.querySelector("#renovation-gallery");
 const revealTargets = document.querySelectorAll(
-  ".prices .section-intro, .price-board, .dryer-offer, .services .section-intro, .service-grid, .local-main-image, .local-copy, .local-detail, .steps .section-intro, .step-track, .poster-copy, .poster-card, .visit-copy, .map-frame, .contact-copy, .contact-form"
+  ".prices .section-intro, .price-board, .dryer-offer, .services .section-intro, .service-grid, .local-main-image, .local-copy, .local-detail, .steps .section-intro, .step-track, .visit-copy, .map-frame, .contact-copy, .contact-form"
 );
 
 const WHATSAPP_NUMBER = "34670607756";
@@ -121,18 +121,6 @@ const I18N = {
     "steps.s3desc": "Sigue las indicaciones de la máquina y aprovecha el tiempo.",
     "steps.s4": "Recoge y listo",
     "steps.s4desc": "Tu ropa limpia, seca y preparada para volver a casa.",
-    "posters.eyebrow": "Información del local",
-    "posters.title": "Lo ves aquí.<br />Lo encuentras allí.",
-    "posters.text":
-      "Consulta los carteles reales con los precios, el horario y la información de la zona exclusiva para textiles de mascotas.",
-    "posters.link": "Ver dónde estamos",
-    "posters.priceAlt": "Cartel de Rayo Washing con precios de lavado y servicio para mascotas",
-    "posters.priceCaption": "Precios y mascotas",
-    "posters.zoom": "Ampliar",
-    "posters.priceLb": "Cartel de precios de Rayo Washing",
-    "posters.hoursAlt": "Cartel de Rayo Washing con horario, dirección y oferta de secado",
-    "posters.hoursCaption": "Horario y dirección",
-    "posters.hoursLb": "Cartel de horario y dirección de Rayo Washing",
     "visit.eyebrow": "Ven cuando te vaya bien",
     "visit.title": "Estamos en el centro de Abrera.",
     "visit.text":
@@ -266,18 +254,6 @@ const I18N = {
     "steps.s3desc": "Follow the machine's instructions and make the most of your time.",
     "steps.s4": "Collect and go",
     "steps.s4desc": "Your clothes clean, dry and ready to go home.",
-    "posters.eyebrow": "On-site information",
-    "posters.title": "See it here.<br />Find it there.",
-    "posters.text":
-      "Browse the real posters with prices, opening hours and details of the pets-only textile zone.",
-    "posters.link": "See where we are",
-    "posters.priceAlt": "Rayo Washing poster with wash prices and pet service",
-    "posters.priceCaption": "Prices & pets",
-    "posters.zoom": "Zoom in",
-    "posters.priceLb": "Rayo Washing price poster",
-    "posters.hoursAlt": "Rayo Washing poster with hours, address and drying offer",
-    "posters.hoursCaption": "Hours & address",
-    "posters.hoursLb": "Rayo Washing hours and address poster",
     "visit.eyebrow": "Come whenever it suits you",
     "visit.title": "We're right in central Abrera.",
     "visit.text": "Open seven days a week from 8:00 to 22:00, right next to easy parking.",
@@ -410,18 +386,6 @@ const I18N = {
     "steps.s3desc": "Segueix les indicacions de la màquina i aprofita el temps.",
     "steps.s4": "Recull i llest",
     "steps.s4desc": "La teva roba neta, eixuta i preparada per tornar a casa.",
-    "posters.eyebrow": "Informació del local",
-    "posters.title": "Ho veus aquí.<br />Ho trobes allà.",
-    "posters.text":
-      "Consulta els cartells reals amb els preus, l'horari i la informació de la zona exclusiva per a tèxtils de mascotes.",
-    "posters.link": "Veure on som",
-    "posters.priceAlt": "Cartell de Rayo Washing amb preus de rentat i servei per a mascotes",
-    "posters.priceCaption": "Preus i mascotes",
-    "posters.zoom": "Ampliar",
-    "posters.priceLb": "Cartell de preus de Rayo Washing",
-    "posters.hoursAlt": "Cartell de Rayo Washing amb horari, adreça i oferta d'assecat",
-    "posters.hoursCaption": "Horari i adreça",
-    "posters.hoursLb": "Cartell d'horari i adreça de Rayo Washing",
     "visit.eyebrow": "Vine quan et vagi bé",
     "visit.title": "Som al centre d'Abrera.",
     "visit.text":

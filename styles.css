@@ -152,8 +152,7 @@ h3 {
 
 .section-intro h2,
 .local-copy h2,
-.visit-copy h2,
-.poster-copy h2 {
+.visit-copy h2 {
   font-size: clamp(46px, 6vw, 80px);
   text-transform: uppercase;
 }
@@ -1457,126 +1456,6 @@ h3 {
   color: var(--ink-soft);
 }
 
-/* Posters */
-.posters {
-  position: relative;
-  min-height: 820px;
-  overflow: hidden;
-  padding: 130px 0;
-  color: var(--white);
-  background:
-    linear-gradient(115deg, #006bb2 0%, #008ad1 55%, #15b9d2 100%);
-}
-
-.posters::before {
-  position: absolute;
-  top: 90px;
-  left: -80px;
-  width: 230px;
-  height: 230px;
-  border: 32px solid rgba(255, 255, 255, 0.06);
-  border-radius: 50%;
-  content: "";
-}
-
-.poster-layout {
-  display: grid;
-  grid-template-columns: minmax(300px, 0.72fr) minmax(240px, 0.48fr) minmax(240px, 0.48fr);
-  gap: 42px;
-  align-items: center;
-}
-
-.poster-copy {
-  position: relative;
-  z-index: 2;
-  max-width: 500px;
-  padding-right: 25px;
-}
-
-.poster-copy > p:not(.eyebrow) {
-  max-width: 450px;
-  margin-top: 28px;
-  color: rgba(255, 255, 255, 0.8);
-  line-height: 1.8;
-}
-
-.text-link {
-  display: inline-block;
-  margin-top: 32px;
-  padding-bottom: 4px;
-  border-bottom: 2px solid var(--bolt);
-  font-size: 12px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  transition: color 180ms ease;
-}
-
-.text-link:hover {
-  color: var(--bolt);
-}
-
-.poster-card {
-  overflow: hidden;
-  background: var(--white);
-  box-shadow: 0 30px 60px rgba(2, 17, 30, 0.3);
-  transition: transform 260ms ease;
-}
-
-.poster-card:hover {
-  z-index: 3;
-  transform: translateY(-8px) rotate(0deg);
-}
-
-.poster-card picture {
-  display: block;
-  aspect-ratio: 1748 / 2480;
-  overflow: hidden;
-}
-
-.poster-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.poster-card figcaption {
-  display: flex;
-  min-height: 58px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 12px 16px;
-  color: var(--ink);
-}
-
-.poster-card figcaption span {
-  font-size: 11px;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.poster-zoom {
-  padding: 6px 0;
-  color: var(--blue);
-  border: 0;
-  border-bottom: 1px solid var(--blue);
-  background: transparent;
-  cursor: pointer;
-  font-size: 10px;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.poster-front {
-  transform: rotate(-2.5deg);
-}
-
-.poster-back {
-  margin-top: 74px;
-  transform: rotate(2.5deg);
-}
-
 /* Visit */
 .visit {
   padding: 130px 0;
@@ -2088,11 +1967,6 @@ h3 {
     height: 230px;
   }
 
-  .poster-layout {
-    grid-template-columns: minmax(290px, 0.75fr) repeat(2, minmax(200px, 0.5fr));
-    gap: 24px;
-  }
-
   .visit-layout {
     gap: 48px;
   }
@@ -2303,7 +2177,6 @@ h3 {
   .services,
   .local-story,
   .steps,
-  .posters,
   .visit {
     padding-top: 90px;
     padding-bottom: 95px;
@@ -2398,21 +2271,6 @@ h3 {
     border-bottom: 1px solid rgba(255, 255, 255, 0.18);
   }
 
-  .poster-layout {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-  }
-
-  .poster-copy {
-    grid-column: 1 / -1;
-    max-width: 700px;
-    margin-bottom: 20px;
-  }
-
-  .poster-back {
-    margin-top: 55px;
-  }
-
   .visit-layout {
     grid-template-columns: 1fr;
   }
@@ -2445,8 +2303,7 @@ h3 {
 
   .section-intro h2,
   .local-copy h2,
-  .visit-copy h2,
-  .poster-copy h2 {
+  .visit-copy h2 {
     font-size: 48px;
   }
 
@@ -2516,7 +2373,6 @@ h3 {
   .services,
   .local-story,
   .steps,
-  .posters,
   .visit {
     padding-top: 76px;
     padding-bottom: 80px;
@@ -2635,30 +2491,6 @@ h3 {
 
   .step-track span {
     margin-bottom: 44px;
-  }
-
-  .poster-layout {
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-  }
-
-  .poster-copy {
-    margin-bottom: 24px;
-    padding-right: 0;
-  }
-
-  .poster-card figcaption {
-    display: grid;
-    gap: 6px;
-    min-height: 76px;
-  }
-
-  .poster-card figcaption span {
-    font-size: 9px;
-  }
-
-  .poster-back {
-    margin-top: 34px;
   }
 
   .visit-info div {
