@@ -766,6 +766,19 @@ h3 {
   line-height: 1;
 }
 
+.dryer-poster-btn {
+  flex: 0 0 auto;
+  justify-self: start;
+  padding: 12px 18px;
+  color: var(--blue-dark);
+  border: 0;
+  background: var(--white);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
 /* Services */
 .services {
   position: relative;
