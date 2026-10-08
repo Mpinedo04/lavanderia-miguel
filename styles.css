@@ -1355,7 +1355,7 @@ h3 {
   transform: rotate(90deg);
 }
 
-.gallery-more.is-open .gallery-more-icon::after {
+.gallery-more.is-pinned .gallery-more-icon::after {
   transform: rotate(0deg);
 }
 

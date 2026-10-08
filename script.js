@@ -454,7 +454,7 @@ const syncDynamicTexts = () => {
   if (galleryMore && galleryMoreToggle) {
     const galleryLabel = galleryMoreToggle.querySelector("span");
     if (galleryLabel) {
-      galleryLabel.textContent = galleryMore.classList.contains("is-open")
+      galleryLabel.textContent = galleryMore.classList.contains("is-pinned")
         ? t("gallery.less")
         : t("gallery.more");
     }
@@ -634,12 +634,14 @@ if (galleryMore && galleryMoreToggle && renovationGallery) {
   let galleryPinned = false;
   let hoverSuppressed = false;
 
+  // El hover solo previsualiza; el texto y el icono reflejan si está fijada con clic.
   const setGalleryState = (isOpen) => {
     galleryMore.classList.toggle("is-open", isOpen);
+    galleryMore.classList.toggle("is-pinned", isOpen && galleryPinned);
     galleryMoreToggle.setAttribute("aria-expanded", String(isOpen));
     renovationGallery.toggleAttribute("inert", !isOpen);
     const galleryLabel = galleryMoreToggle.querySelector("span");
-    if (galleryLabel) galleryLabel.textContent = isOpen ? t("gallery.less") : t("gallery.more");
+    if (galleryLabel) galleryLabel.textContent = galleryPinned ? t("gallery.less") : t("gallery.more");
   };
 
   galleryMore.addEventListener("pointerenter", (event) => {
@@ -654,9 +656,8 @@ if (galleryMore && galleryMoreToggle && renovationGallery) {
   });
 
   galleryMoreToggle.addEventListener("click", () => {
-    const isOpen = galleryMore.classList.contains("is-open");
-
-    if (isOpen) {
+    // Fijada: el clic la cierra. Abierta solo por hover (o cerrada): el clic la fija.
+    if (galleryPinned) {
       galleryPinned = false;
       hoverSuppressed = true;
       setGalleryState(false);
