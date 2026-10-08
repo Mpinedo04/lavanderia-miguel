@@ -432,6 +432,7 @@ h3 {
   display: block;
   width: 20px;
   height: 12px;
+  box-shadow: 0 0 0 1px rgba(9, 20, 31, 0.35);
 }
 
 .lang-btn + .lang-btn {
@@ -2448,6 +2449,18 @@ h3 {
 
   .dryer-offer p {
     line-height: 1;
+  }
+
+  .dryer-offer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 16px;
+  }
+
+  .dryer-poster-btn {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    width: 96px;
   }
 
   .service-card {
