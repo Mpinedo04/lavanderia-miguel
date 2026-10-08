@@ -651,7 +651,8 @@ if (galleryMore && galleryMoreToggle && renovationGallery) {
   galleryMore.addEventListener("pointerleave", (event) => {
     if (event.pointerType === "mouse") {
       hoverSuppressed = false;
-      if (!galleryPinned && !galleryMore.contains(document.activeElement)) setGalleryState(false);
+      // Solo el foco de teclado la mantiene abierta; el que deja un clic no cuenta.
+      if (!galleryPinned && !galleryMore.querySelector(":focus-visible")) setGalleryState(false);
     }
   });
 
