@@ -70,3 +70,10 @@ lavanderia-miguel/
 ├── script.js                               # Lógica cliente: i18n, menú móvil, lightbox y animaciones
 ├── styles.css                              # Estilos globales, variables y media queries
 └── README.md                               # Documentación del proyecto
+```
+
+---
+
+## 📝 Pendiente
+
+- **Datos fiscales del titular:** `aviso-legal.html` y `privacidad.html` están publicadas con el texto «Datos fiscales pendientes de completar por el negocio». Falta añadir el nombre o razón social, el NIF y el domicilio del titular.
