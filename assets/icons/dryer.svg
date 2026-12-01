@@ -1,95 +1,162 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="dryer-title dryer-desc">
-  <title id="dryer-title">Secadora rápida</title>
-  <desc id="dryer-desc">Secadora frontal moderna con tambor cálido y ropa en movimiento</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="dr-title dr-desc">
+  <title id="dr-title">Secadora rápida de gran capacidad</title>
+  <desc id="dr-desc">Secadora profesional de 17 kg con tambor cálido luminoso, flujo de aire caliente, toallas mullidas y aroma fresco</desc>
   <defs>
-    <linearGradient id="dryer-case" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.54" stop-color="#f8f8f5"/>
-      <stop offset="1" stop-color="#cfd8dd"/>
-    </linearGradient>
-    <linearGradient id="dryer-side" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ccd5da"/>
-      <stop offset="1" stop-color="#7b8d97"/>
-    </linearGradient>
-    <linearGradient id="dryer-panel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5a2316"/>
-      <stop offset="0.48" stop-color="#be4527"/>
-      <stop offset="1" stop-color="#ff9d2f"/>
-    </linearGradient>
-    <radialGradient id="dryer-glass" cx="38%" cy="30%" r="77%">
-      <stop offset="0" stop-color="#ffd792"/>
-      <stop offset="0.38" stop-color="#ff9b38"/>
-      <stop offset="0.75" stop-color="#b63b20"/>
-      <stop offset="1" stop-color="#3b1713"/>
+    <radialGradient id="dr-aura" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#ff8a2b" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ef4b33" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#09141f" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="dryer-metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff9ec"/>
-      <stop offset="0.25" stop-color="#f7b55c"/>
-      <stop offset="0.5" stop-color="#fff7df"/>
-      <stop offset="1" stop-color="#b54c2c"/>
+    <linearGradient id="dr-body" x1="184" y1="48" x2="470" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#eef2f6"/>
+      <stop offset="100%" stop-color="#c3ced8"/>
     </linearGradient>
-    <clipPath id="dryer-drum-clip">
-      <circle cx="333" cy="307" r="104"/>
+    <linearGradient id="dr-side" x1="468" y1="54" x2="516" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9fb0bf"/>
+      <stop offset="100%" stop-color="#536575"/>
+    </linearGradient>
+    <linearGradient id="dr-fascia" x1="186" y1="54" x2="466" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#261312"/>
+      <stop offset="52%" stop-color="#6e2417"/>
+      <stop offset="100%" stop-color="#d45622"/>
+    </linearGradient>
+    <linearGradient id="dr-copper" x1="214" y1="184" x2="442" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="24%" stop-color="#f7ad4f"/>
+      <stop offset="50%" stop-color="#fff8e3"/>
+      <stop offset="76%" stop-color="#c95027"/>
+      <stop offset="100%" stop-color="#f7c06c"/>
+    </linearGradient>
+    <radialGradient id="dr-drum-bg" cx="44%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="35%" stop-color="#ff9933"/>
+      <stop offset="72%" stop-color="#ba371b"/>
+      <stop offset="100%" stop-color="#36110e"/>
+    </radialGradient>
+    <linearGradient id="dr-basket" x1="94" y1="364" x2="206" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff6b44"/>
+      <stop offset="100%" stop-color="#ba2d1d"/>
+    </linearGradient>
+    <clipPath id="dr-drum-clip">
+      <circle cx="326" cy="296" r="92"/>
     </clipPath>
-    <filter id="dryer-shadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#02070c" flood-opacity="0.4"/>
-    </filter>
-    <filter id="dryer-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="16"/>
+    <filter id="dr-drop" x="-15%" y="-12%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
   </defs>
 
-  <g opacity="0.6" fill="none" stroke-linecap="round">
-    <path d="M107 144c18-18 18-38 0-56" stroke="#ff9d2f" stroke-width="8"/>
-    <path d="M139 155c25-24 25-52 0-76" stroke="#ef4b33" stroke-width="6"/>
-    <path d="M550 349c20-18 20-42 0-60" stroke="#ff9d2f" stroke-width="7"/>
+  <!-- Halo cálido para fondo oscuro #09141f -->
+  <circle cx="334" cy="284" r="226" fill="url(#dr-aura)"/>
+
+  <!-- Ondas de calor y destellos de aroma -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M104 166c18-18 18-38 0-56s-18-38 0-56" stroke="#ff9d2f" stroke-width="5.5" opacity="0.72"/>
+    <path d="M134 182c18-18 18-38 0-56s-18-38 0-56" stroke="#ef4b33" stroke-width="4.5" opacity="0.62"/>
+    <path d="M558 344c18-18 18-38 0-56s-18-36 0-54" stroke="#ff9d2f" stroke-width="5" opacity="0.65"/>
   </g>
+  <path d="M558 148q0 12-12 12 12 0 12 12 0-12 12-12-12 0-12-12Z" fill="#ffd54f" opacity="0.88"/>
+  <path d="M126 244q0 8-8 8 8 0 8 8 0-8 8-8-8 0-8-8Z" fill="#ff9d2f" opacity="0.75"/>
+  <circle cx="584" cy="190" r="4.5" fill="#fff0c2" opacity="0.68"/>
 
-  <ellipse cx="344" cy="468" rx="171" ry="25" fill="#000000" opacity="0.24"/>
-  <circle cx="335" cy="318" r="136" fill="#ff7a2b" opacity="0.16" filter="url(#dryer-glow)"/>
+  <!-- Sombra en suelo -->
+  <ellipse cx="338" cy="466" rx="206" ry="22" fill="#000000" opacity="0.44"/>
+  <ellipse cx="330" cy="460" rx="134" ry="12" fill="#ff7a2b" opacity="0.16"/>
 
-  <g filter="url(#dryer-shadow)">
-    <path d="M459 59 504 82v323l-45 38z" fill="url(#dryer-side)" stroke="#171f26" stroke-width="8" stroke-linejoin="round"/>
-    <rect x="178" y="52" width="291" height="392" rx="25" fill="url(#dryer-case)" stroke="#171f26" stroke-width="9"/>
-    <path d="M183 76c0-11 9-20 20-20h241c11 0 20 9 20 20v87H183z" fill="url(#dryer-panel)"/>
-    <path d="M183 162h281" stroke="#171f26" stroke-width="9"/>
+  <!-- Secadora profesional -->
+  <g filter="url(#dr-drop)">
+    <!-- Patas -->
+    <rect x="210" y="442" width="32" height="14" rx="5" fill="#2c3d4d"/>
+    <rect x="416" y="442" width="32" height="14" rx="5" fill="#2c3d4d"/>
+    <rect x="470" y="424" width="22" height="13" rx="4" fill="#2c3d4d"/>
 
-    <circle cx="223" cy="108" r="13" fill="#ffd53d" stroke="#ffffff" stroke-width="5"/>
-    <rect x="254" y="87" width="94" height="42" rx="8" fill="#171f26" stroke="#ffca63" stroke-width="4"/>
-    <rect x="268" y="99" width="52" height="8" rx="4" fill="#ff9d2f"/>
-    <rect x="268" y="113" width="37" height="5" rx="2.5" fill="#ffffff" opacity="0.55"/>
-    <circle cx="410" cy="108" r="24" fill="#fffaf0" stroke="#e3a05b" stroke-width="5"/>
-    <path d="M410 108V91M410 108l14-7" fill="none" stroke="#4e2018" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="410" cy="108" r="5" fill="#ef4b33"/>
+    <!-- Lateral 3/4 sin escalón superior -->
+    <path d="M450 49 512 72v336l-54 37Z" fill="url(#dr-side)" stroke="#233444" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M480 96v280" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.28"/>
 
-    <circle cx="333" cy="307" r="127" fill="url(#dryer-metal)" stroke="#171f26" stroke-width="8"/>
-    <circle cx="333" cy="307" r="110" fill="#2c1513" stroke="#fff3d6" stroke-width="6"/>
-    <circle cx="333" cy="307" r="102" fill="url(#dryer-glass)"/>
+    <!-- Chasis frontal -->
+    <rect x="180" y="48" width="290" height="398" rx="24" fill="url(#dr-body)" stroke="#2b3d4f" stroke-width="4.5"/>
+    <rect x="182" y="50" width="286" height="394" rx="22" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.55"/>
 
-    <g clip-path="url(#dryer-drum-clip)">
-      <path d="M240 314c18-54 71-82 122-62 42 16 64 67 42 109-30 57-118 61-159 11-17-20-18-38-5-58z" fill="#fff0cc" opacity="0.32"/>
-      <path d="M260 338c24-40 45-54 71-38 27 17 48 8 66-17 2 56-26 92-71 96-31 3-53-11-66-41z" fill="#ffe35b" opacity="0.82"/>
-      <path d="M262 273c28-21 47-19 64 5 19 26 43 31 70 14-15-48-54-77-94-65-18 5-31 21-40 46z" fill="#ef4b33" opacity="0.83"/>
-      <path d="M252 246c29-31 75-43 112-27" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity="0.52"/>
-      <g fill="#fff5da" opacity="0.5">
-        <circle cx="280" cy="277" r="4"/>
-        <circle cx="311" cy="248" r="4"/>
-        <circle cx="365" cy="268" r="4"/>
-        <circle cx="386" cy="322" r="4"/>
-        <circle cx="321" cy="355" r="4"/>
+    <!-- Panel superior cálido -->
+    <path d="M183 72c0-12 10-21 22-21h240c12 0 22 9 22 21v78H183Z" fill="url(#dr-fascia)"/>
+    <path d="M183 150h284" stroke="#241517" stroke-width="4.5"/>
+
+    <!-- Botón de arranque y modo aroma -->
+    <circle cx="226" cy="100" r="18" fill="#3a1914" stroke="#ffba59" stroke-width="2.5"/>
+    <circle cx="226" cy="100" r="11" fill="#ffd53d"/>
+    <circle cx="223" cy="97" r="3" fill="#ffffff" opacity="0.8"/>
+
+    <!-- Display digital 20' -->
+    <rect x="262" y="74" width="114" height="54" rx="10" fill="#130c10" stroke="#ffae42" stroke-width="2.5"/>
+    <text x="278" y="103" fill="#ffd966" font-family="Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.5">20'</text>
+    <rect x="322" y="87" width="40" height="6" rx="3" fill="#ff8f2b"/>
+    <rect x="322" y="98" width="28" height="5" rx="2.5" fill="#fff0d4" opacity="0.5"/>
+    <circle cx="282" cy="115" r="3.5" fill="#ff9d2f"/>
+    <circle cx="295" cy="115" r="3.5" fill="#ef4b33"/>
+    <circle cx="308" cy="115" r="3.5" fill="#ffd53d"/>
+    <rect x="322" y="112" width="40" height="6" rx="3" fill="#ef4b33"/>
+
+    <!-- Dial cobre cepillado -->
+    <circle cx="424" cy="101" r="25" fill="#2c1411" stroke="#ffc266" stroke-width="2" stroke-dasharray="3 6"/>
+    <circle cx="424" cy="101" r="19" fill="url(#dr-copper)" stroke="#2b1411" stroke-width="2.5"/>
+    <circle cx="424" cy="101" r="12" fill="#fff9eb"/>
+    <path d="M424 101 434 94" stroke="#c9391e" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="424" cy="101" r="3.5" fill="#2b1411"/>
+
+    <!-- Bisagra izquierda -->
+    <rect x="200" y="272" width="16" height="48" rx="6" fill="#c79563" stroke="#23191c" stroke-width="4"/>
+
+    <!-- Aro escotilla cobre-oro -->
+    <circle cx="326" cy="296" r="118" fill="url(#dr-copper)" stroke="#22171b" stroke-width="5"/>
+    <path d="M240 224a108 108 0 0 1 138-20" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.82"/>
+    <circle cx="326" cy="296" r="99" fill="#2b1210" stroke="#ffe8b8" stroke-width="3.5" stroke-opacity="0.72"/>
+    <circle cx="326" cy="296" r="92" fill="url(#dr-drum-bg)"/>
+
+    <!-- Interior del tambor cálido -->
+    <g clip-path="url(#dr-drum-clip)">
+      <g fill="#fff2cc" opacity="0.22">
+        <circle cx="292" cy="256" r="3.5"/><circle cx="318" cy="246" r="3.5"/><circle cx="344" cy="246" r="3.5"/><circle cx="368" cy="258" r="3.5"/>
+        <circle cx="278" cy="282" r="3.5"/><circle cx="304" cy="272" r="3.5"/><circle cx="334" cy="272" r="3.5"/><circle cx="364" cy="282" r="3.5"/>
       </g>
+
+      <!-- Prendas y toallas mullidas girando -->
+      <path d="M242 326c16-46 58-68 102-52 38 14 56 54 40 90-22 46-96 54-134 14-14-14-16-32-8-52Z" fill="#fff1cc" opacity="0.28"/>
+      <path d="M254 344c22-34 52-42 78-22 24 18 46 12 64-10-4 44-34 76-76 78-32 2-56-14-66-46Z" fill="#ffd95c" opacity="0.9"/>
+      <path d="M262 278c24-24 50-22 68 2 18 22 42 26 66 8-12-40-48-68-86-58-22 6-38 22-48 48Z" fill="#ef4b33" opacity="0.88"/>
+      <path d="M276 348c20-16 42-14 60 2 16 14 34 10 48-4" fill="none" stroke="#fff7df" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+      <!-- Flujos de aire caliente en rotación -->
+      <path d="M376 238a72 72 0 0 1 18 86" fill="none" stroke="#fff7df" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M385 314 393 328 405 316" fill="none" stroke="#fff7df" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M276 354a72 72 0 0 1-16-84" fill="none" stroke="#ffe5a3" stroke-width="5.5" stroke-linecap="round" opacity="0.82"/>
+      <path d="M251 280 261 267 271 280" fill="none" stroke="#ffe5a3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
     </g>
 
-    <path d="M397 250a77 77 0 0 1 16 88" fill="none" stroke="#fff6d9" stroke-width="8" stroke-linecap="round"/>
-    <path d="m404 344 20-4-7-19z" fill="#fff6d9"/>
-    <rect x="214" y="414" width="55" height="11" rx="5.5" fill="#171f26" opacity="0.85"/>
-    <rect x="397" y="414" width="37" height="11" rx="5.5" fill="#171f26" opacity="0.85"/>
+    <!-- Brillo cristal y tirador metálico visible -->
+    <path d="M252 254a84 84 0 0 1 94-40" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.52"/>
+    <path d="M426 266c8 14 8 46 0 60" fill="none" stroke="#23191c" stroke-width="11" stroke-linecap="round"/>
+    <path d="M426 266c8 14 8 46 0 60" fill="none" stroke="#ffe7ba" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Rejilla de ventilación inferior -->
+    <rect x="210" y="418" width="232" height="16" rx="6" fill="#23303d"/>
+    <g stroke="#8ea2b3" stroke-width="2.5" stroke-linecap="round">
+      <path d="M226 426h34M272 426h34M318 426h34M364 426h34M410 426h18"/>
+    </g>
   </g>
 
-  <g transform="translate(112 358)">
-    <path d="M13 23h93l-12 66H25z" fill="#ef4b33" stroke="#171f26" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M7 23h105" stroke="#171f26" stroke-width="8" stroke-linecap="round"/>
-    <path d="M31 23c3-19 13-28 28-28s25 9 28 28" fill="none" stroke="#171f26" stroke-width="7"/>
-    <path d="M38 45h44M34 62h50" stroke="#ffd53d" stroke-width="6" stroke-linecap="round"/>
+  <!-- Cesta de toallas cálidas y esponjosas -->
+  <g transform="translate(88 344)">
+    <!-- Toallas enrolladas y dobladas llenando la cesta -->
+    <rect x="18" y="14" width="66" height="24" rx="12" fill="#fff4d6" stroke="#22171b" stroke-width="4.5"/>
+    <rect x="64" y="15" width="58" height="22" rx="11" fill="#ffcf54" stroke="#22171b" stroke-width="4.5"/>
+    <rect x="38" y="1" width="68" height="22" rx="11" fill="#ffe175" stroke="#22171b" stroke-width="4.5"/>
+    <path d="M52 12h40M30 26h34" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+    <!-- Cesta coral-terracota -->
+    <path d="M14 36h114l-13 74H27Z" fill="url(#dr-basket)" stroke="#22171b" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="8" y="30" width="126" height="13" rx="6.5" fill="#ff9d2f" stroke="#22171b" stroke-width="4.5"/>
+    <rect x="34" y="56" width="32" height="8" rx="4" fill="#ffd966"/>
+    <rect x="74" y="56" width="32" height="8" rx="4" fill="#fff3cc" opacity="0.85"/>
+    <rect x="40" y="74" width="60" height="8" rx="4" fill="#ffd966" opacity="0.88"/>
   </g>
 </svg>

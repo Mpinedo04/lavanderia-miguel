@@ -11,6 +11,7 @@ const lightboxStage = document.querySelector(".lightbox-stage");
 const lightboxPrevious = document.querySelector(".lightbox-prev");
 const lightboxNext = document.querySelector(".lightbox-next");
 const lightboxCounter = document.querySelector(".lightbox-counter");
+const lightboxCaption = document.querySelector(".lightbox-caption");
 const lightboxButtons = document.querySelectorAll("[data-lightbox-src]");
 const galleryMore = document.querySelector("[data-gallery-more]");
 const galleryMoreToggle = document.querySelector(".gallery-more-toggle");
@@ -21,8 +22,10 @@ const revealTargets = document.querySelectorAll(
 
 const WHATSAPP_NUMBER = "34670607756";
 const LANG_STORAGE_KEY = "rw-lang";
+const mobileNavMedia = window.matchMedia("(max-width: 820px)");
 let activeLightboxItems = [];
 let activeLightboxIndex = 0;
+let lastLightboxTrigger = null;
 let swipeStartX = null;
 let currentLang = "es";
 
@@ -34,6 +37,7 @@ const I18N = {
     skip: "Saltar al contenido",
     "lang.aria": "Cambio de idioma",
     "brand.aria": "Rayo Washing, volver al inicio",
+    "brand.tagline": "Autoservicio · Abrera",
     "nav.aria": "Navegación principal",
     "nav.prices": "Precios",
     "nav.services": "Servicios",
@@ -75,6 +79,9 @@ const I18N = {
     "prices.dryerTag": "Secadora de 17 kg",
     "prices.dryerTitle": "Seca más. Espera menos.",
     "prices.dryerPrice": "<b>2€</b> / 20 minutos",
+    "prices.dryerPosterAria": "Ampliar cartel de secado premium",
+    "prices.dryerPosterAlt": "Cartel de secado premium con aroma",
+    "prices.dryerPosterCta": "Ver cartel",
     "services.eyebrow": "Tres zonas, una colada resuelta",
     "services.title": "Todo lo que necesitas,<br />sin complicaciones",
     "services.s1title": "Lavado autoservicio",
@@ -150,6 +157,7 @@ const I18N = {
     "footer.legal": "Aviso legal",
     "footer.privacy": "Privacidad",
     "mobileWa.aria": "Enviar un WhatsApp a Rayo Washing",
+    "lightbox.dialogAria": "Visor de imágenes",
     "lightbox.close": "Cerrar",
     "lightbox.closeAria": "Cerrar imagen ampliada",
     "lightbox.prevAria": "Ver imagen anterior",
@@ -159,14 +167,17 @@ const I18N = {
     "form.contactLabel": "Contacto: ",
     "form.messageLabel": "Mensaje: ",
     "form.status": "Se ha abierto WhatsApp con tu mensaje preparado.",
+    "form.statusBlocked": "Si WhatsApp no se ha abierto automáticamente, ábrelo aquí:",
+    "form.openManual": "Abrir WhatsApp",
   },
   en: {
     "meta.title": "Rayo Washing | Self-service laundry in Abrera",
     "meta.description":
-      "Rayo Washing, self-service laundry in Abrera with washing, drying, a heated space and a dedicated washer for pet textiles.",
+      "Rayo Washing, self-service laundry in Abrera with washing, drying, an air-conditioned space and a dedicated washer for pet textiles.",
     skip: "Skip to content",
     "lang.aria": "Language switch",
     "brand.aria": "Rayo Washing, back to the top",
+    "brand.tagline": "Self-service · Abrera",
     "nav.aria": "Main navigation",
     "nav.prices": "Prices",
     "nav.services": "Services",
@@ -177,7 +188,7 @@ const I18N = {
     "menu.close": "Close menu",
     "hero.eyebrow": "Self-service laundry in Abrera",
     "hero.subtitle":
-      "Wash and dry your laundry with large-capacity machines, clear prices and a heated space.",
+      "Wash and dry your laundry with large-capacity machines, clear prices and an air-conditioned space.",
     "hero.actionsAria": "Main actions",
     "hero.ctaPrices": "See prices",
     "hero.ctaDirections": "Directions",
@@ -208,6 +219,9 @@ const I18N = {
     "prices.dryerTag": "17 kg dryer",
     "prices.dryerTitle": "Dries more. Waits less.",
     "prices.dryerPrice": "<b>2€</b> / 20 min",
+    "prices.dryerPosterAria": "Enlarge premium drying poster",
+    "prices.dryerPosterAlt": "Premium scented drying poster",
+    "prices.dryerPosterCta": "View poster",
     "services.eyebrow": "Three zones, one easy wash",
     "services.title": "Everything you need,<br />with no hassle",
     "services.s1title": "Self-service wash",
@@ -219,18 +233,18 @@ const I18N = {
     "local.imgAlt": "Renovated interior of Rayo Washing with washers and dryers",
     "local.tag": "Renovated premises",
     "local.eyebrow": "Made for everyday life",
-    "local.title": "A clean, bright and heated space.",
+    "local.title": "A clean, bright and air-conditioned space.",
     "local.text":
       "A renewed interior with visible machines, folding surfaces and enough room to sort out your laundry with ease. Everything designed so you can walk in, wash and get on with your day.",
-    "local.f1": "Heated premises",
+    "local.f1": "Air-conditioned premises",
     "local.f2": "Detergent & softener included",
     "local.f3": "Easy parking nearby",
     "local.f4": "Large-capacity machines",
     "local.galleryAria": "Highlighted photos of the renovated premises",
     "local.dryersAria": "Enlarge photo of the dryers and folding area",
     "local.dryersAlt": "Dryers and folding area of the renovated premises",
-    "local.waitAria": "Enlarge photo of the heated waiting area",
-    "local.waitAlt": "Heated waiting area of the renovated premises",
+    "local.waitAria": "Enlarge photo of the air-conditioned waiting area",
+    "local.waitAlt": "Air-conditioned waiting area of the renovated premises",
     "local.moreAria": "More photos of the renovated premises",
     "local.rowAria": "Enlarge photo of the row of washers",
     "local.rowAlt": "Row of washers in the renovated premises",
@@ -282,6 +296,7 @@ const I18N = {
     "footer.legal": "Legal notice",
     "footer.privacy": "Privacy",
     "mobileWa.aria": "Send a WhatsApp to Rayo Washing",
+    "lightbox.dialogAria": "Image viewer",
     "lightbox.close": "Close",
     "lightbox.closeAria": "Close enlarged image",
     "lightbox.prevAria": "View previous image",
@@ -291,6 +306,8 @@ const I18N = {
     "form.contactLabel": "Contact: ",
     "form.messageLabel": "Message: ",
     "form.status": "WhatsApp has opened with your message ready to send.",
+    "form.statusBlocked": "If WhatsApp didn't open automatically, tap here:",
+    "form.openManual": "Open WhatsApp",
   },
   ca: {
     "meta.title": "Rayo Washing | Bugaderia autoservei a Abrera",
@@ -299,6 +316,7 @@ const I18N = {
     skip: "Salta al contingut",
     "lang.aria": "Canvi d'idioma",
     "brand.aria": "Rayo Washing, tornar a l'inici",
+    "brand.tagline": "Autobugaderia · Abrera",
     "nav.aria": "Navegació principal",
     "nav.prices": "Preus",
     "nav.services": "Serveis",
@@ -338,8 +356,11 @@ const I18N = {
     "prices.w4": "Mascotes 10 kg",
     "prices.w4desc": "Mantes, llits i tovallols",
     "prices.dryerTag": "Assecadora de 17 kg",
-    "prices.dryerTitle": "Eixuga més. Esperes menys.",
+    "prices.dryerTitle": "Eixuga més. Espera menys.",
     "prices.dryerPrice": "<b>2€</b> / 20 minuts",
+    "prices.dryerPosterAria": "Ampliar cartell d'assecat prèmium",
+    "prices.dryerPosterAlt": "Cartell d'assecat prèmium amb aroma",
+    "prices.dryerPosterCta": "Veure cartell",
     "services.eyebrow": "Tres zones, una bugada resolta",
     "services.title": "Tot el que necessites,<br />sense complicacions",
     "services.s1title": "Rentat autoservei",
@@ -415,6 +436,7 @@ const I18N = {
     "footer.legal": "Avís legal",
     "footer.privacy": "Privacitat",
     "mobileWa.aria": "Enviar un WhatsApp a Rayo Washing",
+    "lightbox.dialogAria": "Visor d'imatges",
     "lightbox.close": "Tancar",
     "lightbox.closeAria": "Tancar imatge ampliada",
     "lightbox.prevAria": "Veure imatge anterior",
@@ -424,6 +446,8 @@ const I18N = {
     "form.contactLabel": "Contacte: ",
     "form.messageLabel": "Missatge: ",
     "form.status": "S'ha obert el WhatsApp amb el teu missatge preparat.",
+    "form.statusBlocked": "Si el WhatsApp no s'ha obert automàticament, obre'l aquí:",
+    "form.openManual": "Obrir WhatsApp",
   },
 };
 
@@ -470,6 +494,18 @@ const applyLang = (lang) => {
     .querySelector('meta[name="description"]')
     ?.setAttribute("content", t("meta.description"));
   document
+    .querySelector('meta[property="og:title"]')
+    ?.setAttribute("content", t("meta.title"));
+  document
+    .querySelector('meta[property="og:description"]')
+    ?.setAttribute("content", t("meta.description"));
+  document
+    .querySelector('meta[name="twitter:title"]')
+    ?.setAttribute("content", t("meta.title"));
+  document
+    .querySelector('meta[name="twitter:description"]')
+    ?.setAttribute("content", t("meta.description"));
+  document
     .querySelector('meta[property="og:locale"]')
     ?.setAttribute("content", { es: "es_ES", en: "en_GB", ca: "ca_ES" }[currentLang] || "es_ES");
 
@@ -508,6 +544,12 @@ const applyLang = (lang) => {
   });
 
   syncDynamicTexts();
+  if (lightbox?.classList.contains("is-open") && activeLightboxItems.length) {
+    const currentItem = activeLightboxItems[activeLightboxIndex];
+    const altText = currentItem?.dataset.lightboxAlt || "";
+    if (lightboxImage) lightboxImage.alt = altText;
+    if (lightboxCaption) lightboxCaption.textContent = altText;
+  }
   storeLang(currentLang);
 };
 
@@ -522,12 +564,29 @@ const updateHeaderState = () => {
 updateHeaderState();
 window.addEventListener("scroll", updateHeaderState, { passive: true });
 
-const setMenuState = (isOpen) => {
+const syncNavInteractivity = () => {
+  if (!mainNav) return;
+  const isOpen = document.body.classList.contains("nav-open");
+  mainNav.inert = mobileNavMedia.matches && !isOpen;
+};
+
+const setMenuState = (isOpen, { restoreFocus = false } = {}) => {
+  const wasOpen = document.body.classList.contains("nav-open");
   document.body.classList.toggle("nav-open", isOpen);
   mainNav?.classList.toggle("is-open", isOpen);
   navToggle?.setAttribute("aria-expanded", String(isOpen));
   navToggle?.setAttribute("aria-label", isOpen ? t("menu.close") : t("menu.open"));
+  syncNavInteractivity();
+  if (restoreFocus && wasOpen && !isOpen) {
+    navToggle?.focus();
+  }
 };
+
+syncNavInteractivity();
+mobileNavMedia.addEventListener("change", (event) => {
+  if (!event.matches) setMenuState(false);
+  else syncNavInteractivity();
+});
 
 if (navToggle) {
   navToggle.addEventListener("click", () => {
@@ -539,6 +598,15 @@ navLinks.forEach((link) => {
   link.addEventListener("click", () => {
     setMenuState(false);
   });
+});
+
+document.addEventListener("click", (event) => {
+  if (!document.body.classList.contains("nav-open")) return;
+  const target = event.target;
+  if (!(target instanceof Node)) return;
+  if (!siteHeader?.contains(target) && !mainNav?.contains(target)) {
+    setMenuState(false);
+  }
 });
 
 document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -566,29 +634,48 @@ if (contactForm) {
     ].filter(Boolean).join("\n");
 
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
+    const popup = window.open(url, "_blank", "noopener,noreferrer");
 
     if (status) {
-      status.textContent = t("form.status");
+      status.textContent = "";
+      const messageNode = document.createElement("span");
+      messageNode.textContent = popup ? t("form.status") : t("form.statusBlocked");
+      const fallbackLink = document.createElement("a");
+      fallbackLink.className = "form-status-link";
+      fallbackLink.href = url;
+      fallbackLink.target = "_blank";
+      fallbackLink.rel = "noopener noreferrer";
+      fallbackLink.textContent = t("form.openManual");
+      status.append(messageNode, fallbackLink);
+    }
+
+    if (popup) {
+      contactForm.reset();
     }
   });
 }
 
 const closeLightbox = () => {
-  if (!lightbox || !lightboxImage) return;
+  if (!lightbox || !lightboxImage || !lightbox.classList.contains("is-open")) return;
   lightbox.classList.remove("is-open");
   lightbox.setAttribute("aria-hidden", "true");
-  lightboxImage.src = "";
+  lightboxImage.removeAttribute("src");
   lightboxImage.alt = "";
+  if (lightboxCaption) lightboxCaption.textContent = "";
   document.body.classList.remove("lightbox-open");
+  const trigger = lastLightboxTrigger;
+  lastLightboxTrigger = null;
+  trigger?.focus();
 };
 
 const showLightboxItem = (index) => {
   if (!lightboxImage || !activeLightboxItems.length) return;
   activeLightboxIndex = (index + activeLightboxItems.length) % activeLightboxItems.length;
   const item = activeLightboxItems[activeLightboxIndex];
+  const altText = item.dataset.lightboxAlt || "";
   lightboxImage.src = item.dataset.lightboxSrc || "";
-  lightboxImage.alt = item.dataset.lightboxAlt || "";
+  lightboxImage.alt = altText;
+  if (lightboxCaption) lightboxCaption.textContent = altText;
   if (lightboxCounter) lightboxCounter.textContent = `${activeLightboxIndex + 1} / ${activeLightboxItems.length}`;
 };
 
@@ -600,6 +687,7 @@ const moveLightbox = (direction) => {
 lightboxButtons.forEach((button) => {
   button.addEventListener("click", () => {
     if (!lightbox || !lightboxImage) return;
+    lastLightboxTrigger = button;
     const group = button.dataset.lightboxGroup;
     activeLightboxItems = group
       ? [...document.querySelectorAll(`[data-lightbox-group="${group}"]`)]
@@ -685,11 +773,29 @@ lightbox?.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (lightbox?.classList.contains("is-open") && event.key === "ArrowLeft") moveLightbox(-1);
-  if (lightbox?.classList.contains("is-open") && event.key === "ArrowRight") moveLightbox(1);
+  if (lightbox?.classList.contains("is-open")) {
+    if (event.key === "ArrowLeft") moveLightbox(-1);
+    if (event.key === "ArrowRight") moveLightbox(1);
+    if (event.key === "Tab") {
+      const focusables = [lightboxClose, lightboxPrevious, lightboxNext].filter(
+        (el) => el && el.offsetParent !== null
+      );
+      if (focusables.length) {
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    }
+  }
   if (event.key === "Escape") {
     closeLightbox();
-    setMenuState(false);
+    setMenuState(false, { restoreFocus: true });
   }
 });
 

@@ -1,99 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="pet-title pet-desc">
-  <title id="pet-title">Lavadora para textiles de mascotas</title>
-  <desc id="pet-desc">Lavadora exclusiva con huella, manta y accesorios para mascotas</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="pw-title pw-desc">
+  <title id="pw-title">Lavadora exclusiva para textiles de mascotas</title>
+  <desc id="pw-desc">Lavadora exclusiva de mascotas con programa higiénico, tambor aguamarina con huella, cama mullida y detergente pet care</desc>
   <defs>
-    <linearGradient id="pet-case" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.6" stop-color="#f9fcfb"/>
-      <stop offset="1" stop-color="#dbe8e7"/>
+    <linearGradient id="pw-body" x1="184" y1="48" x2="470" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f7fbfc"/>
+      <stop offset="100%" stop-color="#dbe9ee"/>
     </linearGradient>
-    <linearGradient id="pet-side" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff8b51"/>
-      <stop offset="1" stop-color="#d9362b"/>
+    <linearGradient id="pw-side" x1="468" y1="54" x2="516" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff744d"/>
+      <stop offset="100%" stop-color="#c92320"/>
     </linearGradient>
-    <linearGradient id="pet-panel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#102f55"/>
-      <stop offset="0.58" stop-color="#006d91"/>
-      <stop offset="1" stop-color="#17c9d6"/>
+    <linearGradient id="pw-fascia" x1="186" y1="54" x2="466" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09213b"/>
+      <stop offset="58%" stop-color="#0a4c73"/>
+      <stop offset="100%" stop-color="#1199b0"/>
     </linearGradient>
-    <radialGradient id="pet-glass" cx="38%" cy="29%" r="78%">
-      <stop offset="0" stop-color="#eaffff"/>
-      <stop offset="0.4" stop-color="#7be4e7"/>
-      <stop offset="0.75" stop-color="#1498b6"/>
-      <stop offset="1" stop-color="#083954"/>
+    <linearGradient id="pw-ring" x1="212" y1="186" x2="438" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffb07a"/>
+      <stop offset="30%" stop-color="#ff6242"/>
+      <stop offset="65%" stop-color="#ef3d26"/>
+      <stop offset="100%" stop-color="#a81822"/>
+    </linearGradient>
+    <radialGradient id="pw-drum-bg" cx="42%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#e8ffff"/>
+      <stop offset="38%" stop-color="#6ce4ec"/>
+      <stop offset="74%" stop-color="#0e8cb0"/>
+      <stop offset="100%" stop-color="#06314f"/>
     </radialGradient>
-    <linearGradient id="pet-ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff7d6"/>
-      <stop offset="0.3" stop-color="#ff9a4f"/>
-      <stop offset="0.62" stop-color="#ef4938"/>
-      <stop offset="1" stop-color="#ae2033"/>
+    <linearGradient id="pw-water" x1="234" y1="316" x2="418" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4de3ec"/>
+      <stop offset="100%" stop-color="#066c96"/>
     </linearGradient>
-    <filter id="pet-shadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#4f2418" flood-opacity="0.22"/>
-    </filter>
-    <filter id="pet-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="13"/>
+    <clipPath id="pw-drum-clip">
+      <circle cx="326" cy="298" r="92"/>
+    </clipPath>
+    <filter id="pw-drop" x="-15%" y="-12%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#593b00" flood-opacity="0.22"/>
     </filter>
   </defs>
 
-  <g fill="#ef4938" opacity="0.24">
-    <circle cx="118" cy="130" r="12"/>
-    <circle cx="151" cy="101" r="9"/>
-    <circle cx="159" cy="143" r="9"/>
-    <path d="M137 162c-17 0-27 21-15 34 8 8 23 8 31 0 12-13 1-34-16-34z"/>
+  <!-- Acentos gráficos pensados para fondo amarillo #f4df18 -->
+  <g fill="#ef3d26" opacity="0.2" transform="translate(88 112) rotate(-14) scale(0.72)">
+    <circle cx="18" cy="22" r="11"/>
+    <circle cx="48" cy="10" r="10"/>
+    <circle cx="76" cy="26" r="10"/>
+    <path d="M47 42c-19 0-31 24-17 38 9 9 25 9 34 0 14-14 2-38-17-38Z"/>
   </g>
-  <g fill="#0a567f" opacity="0.2" transform="translate(498 72) scale(.8)">
-    <circle cx="18" cy="20" r="12"/>
-    <circle cx="52" cy="10" r="10"/>
-    <circle cx="79" cy="29" r="11"/>
-    <path d="M47 42c-21 0-34 25-19 41 10 10 28 10 38 0 15-16 2-41-19-41z"/>
+  <g fill="#09213b" opacity="0.16" transform="translate(520 78) scale(0.75)">
+    <circle cx="18" cy="22" r="11"/>
+    <circle cx="48" cy="10" r="10"/>
+    <circle cx="76" cy="26" r="10"/>
+    <path d="M47 42c-19 0-31 24-17 38 9 9 25 9 34 0 14-14 2-38-17-38Z"/>
   </g>
+  <path d="M558 214q0 11-11 11 11 0 11 11 0-11 11-11-11 0-11-11Z" fill="#ffffff" opacity="0.92"/>
+  <path d="M126 246q0 9-9 9 9 0 9 9 0-9 9-9-9 0-9-9Z" fill="#ffffff" opacity="0.88"/>
+  <circle cx="576" cy="266" r="8" fill="none" stroke="#09213b" stroke-width="2.5" opacity="0.28"/>
 
-  <ellipse cx="347" cy="469" rx="174" ry="25" fill="#6f2c20" opacity="0.14"/>
-  <ellipse cx="338" cy="420" rx="132" ry="32" fill="#ef4938" opacity="0.12" filter="url(#pet-glow)"/>
+  <!-- Sombra sobre suelo amarillo -->
+  <ellipse cx="338" cy="466" rx="228" ry="22" fill="#4f3500" opacity="0.18"/>
+  <ellipse cx="338" cy="462" rx="164" ry="12" fill="#09213b" opacity="0.16"/>
 
-  <g filter="url(#pet-shadow)">
-    <path d="M461 59 506 82v323l-45 38z" fill="url(#pet-side)" stroke="#123b62" stroke-width="8" stroke-linejoin="round"/>
-    <rect x="180" y="52" width="291" height="392" rx="25" fill="url(#pet-case)" stroke="#123b62" stroke-width="9"/>
-    <path d="M185 76c0-11 9-20 20-20h241c11 0 20 9 20 20v87H185z" fill="url(#pet-panel)"/>
-    <path d="M185 162h281" stroke="#123b62" stroke-width="9"/>
+  <!-- Lavadora exclusiva mascotas -->
+  <g filter="url(#pw-drop)">
+    <!-- Patas -->
+    <rect x="210" y="442" width="32" height="14" rx="5" fill="#09213b"/>
+    <rect x="416" y="442" width="32" height="14" rx="5" fill="#09213b"/>
+    <rect x="470" y="424" width="22" height="13" rx="4" fill="#09213b"/>
 
-    <circle cx="225" cy="108" r="13" fill="#ffd91f" stroke="#ffffff" stroke-width="5"/>
-    <rect x="256" y="87" width="94" height="42" rx="8" fill="#092643" stroke="#9ef1ee" stroke-width="4"/>
-    <path d="M271 107h15l6-9 9 18 7-9h27" fill="none" stroke="#27d8d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="412" cy="108" r="24" fill="#f8ffff" stroke="#72d4d6" stroke-width="5"/>
-    <path d="M412 108V91M412 108l13 8" fill="none" stroke="#123b62" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="412" cy="108" r="5" fill="#ef4938"/>
+    <!-- Lateral coral 3/4 sin escalón superior -->
+    <path d="M450 49 512 72v336l-54 37Z" fill="url(#pw-side)" stroke="#09213b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M480 96v280" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.32"/>
 
-    <circle cx="335" cy="307" r="127" fill="url(#pet-ring)" stroke="#123b62" stroke-width="8"/>
-    <circle cx="335" cy="307" r="110" fill="#0b3854" stroke="#fff6d5" stroke-width="6"/>
-    <circle cx="335" cy="307" r="102" fill="url(#pet-glass)"/>
+    <!-- Chasis blanco -->
+    <rect x="180" y="48" width="290" height="398" rx="24" fill="url(#pw-body)" stroke="#09213b" stroke-width="5.5"/>
 
-    <g fill="#ef4938" stroke="#ffffff" stroke-width="3">
-      <path d="M335 301c-22 0-36 27-21 44 11 12 31 12 42 0 15-17 1-44-21-44z"/>
-      <ellipse cx="296" cy="289" rx="13" ry="18" transform="rotate(-28 296 289)"/>
-      <ellipse cx="320" cy="273" rx="13" ry="18" transform="rotate(-10 320 273)"/>
-      <ellipse cx="350" cy="273" rx="13" ry="18" transform="rotate(10 350 273)"/>
-      <ellipse cx="374" cy="289" rx="13" ry="18" transform="rotate(28 374 289)"/>
+    <!-- Panel de mandos -->
+    <path d="M183 72c0-12 10-21 22-21h240c12 0 22 9 22 21v78H183Z" fill="url(#pw-fascia)"/>
+    <path d="M183 150h284" stroke="#09213b" stroke-width="5"/>
+
+    <!-- Cajetín con icono de huella -->
+    <rect x="200" y="72" width="66" height="58" rx="10" fill="#0b3659" stroke="#6ce4ec" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="214" y="110" width="38" height="6.5" rx="3.2" fill="#9cf8ff"/>
+    <g fill="#f4df18">
+      <circle cx="225" cy="87" r="2.6"/><circle cx="233" cy="84" r="2.6"/><circle cx="241" cy="87" r="2.6"/>
+      <path d="M233 91c-4.5 0-7 5-4 8 2 2 6 2 8 0 3-3 0.5-8-4-8Z"/>
     </g>
 
-    <path d="M248 250c29-36 77-50 119-34" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity="0.58"/>
-    <circle cx="280" cy="343" r="8" fill="#eaffff" opacity="0.7"/>
-    <circle cx="392" cy="336" r="11" fill="#eaffff" opacity="0.62"/>
-    <rect x="216" y="414" width="55" height="11" rx="5.5" fill="#123b62" opacity="0.85"/>
-    <rect x="399" y="414" width="37" height="11" rx="5.5" fill="#123b62" opacity="0.85"/>
+    <!-- Display higiénico con huella y 60° (reemplaza el ECG anterior) -->
+    <rect x="280" y="74" width="104" height="54" rx="10" fill="#06192c" stroke="#6ce4ec" stroke-width="2.5"/>
+    <g fill="#6ce4ec">
+      <circle cx="298" cy="91" r="2.8"/><circle cx="306" cy="87" r="2.8"/><circle cx="314" cy="91" r="2.8"/>
+      <path d="M306 95c-5 0-8 5.5-4.5 9 2.5 2.5 6.5 2.5 9 0 3.5-3.5 0.5-9-4.5-9Z"/>
+    </g>
+    <text x="328" y="100" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="800">60°</text>
+    <rect x="328" y="108" width="42" height="6" rx="3" fill="#17c9d6"/>
+    <circle cx="298" cy="115" r="3" fill="#f4df18"/>
+    <circle cx="310" cy="115" r="3" fill="#ef3d26"/>
+
+    <!-- Dial selector -->
+    <circle cx="424" cy="101" r="25" fill="#06223b" stroke="#85f4fa" stroke-width="2" stroke-dasharray="3 6"/>
+    <circle cx="424" cy="101" r="19" fill="#ffffff" stroke="#09213b" stroke-width="3"/>
+    <circle cx="424" cy="101" r="12" fill="#e9f9fb" stroke="#78d6de" stroke-width="1.5"/>
+    <path d="M424 101 434 94" stroke="#ef3d26" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="424" cy="101" r="3.5" fill="#09213b"/>
+
+    <!-- Bisagra izquierda -->
+    <rect x="200" y="274" width="16" height="48" rx="6" fill="#ff9472" stroke="#09213b" stroke-width="4"/>
+
+    <!-- Escotilla coral -->
+    <circle cx="326" cy="298" r="118" fill="url(#pw-ring)" stroke="#09213b" stroke-width="5.5"/>
+    <path d="M240 226a108 108 0 0 1 138-20" fill="none" stroke="#fff3d6" stroke-width="4.5" stroke-linecap="round" opacity="0.78"/>
+    <circle cx="326" cy="298" r="99" fill="#092845" stroke="#ffffff" stroke-width="3.5" stroke-opacity="0.82"/>
+    <circle cx="326" cy="298" r="92" fill="url(#pw-drum-bg)"/>
+
+    <!-- Interior higiénico con huella integrada -->
+    <g clip-path="url(#pw-drum-clip)">
+      <path d="M224 328c28-18 56 14 86-6 30-19 58 13 88-5 12-7 22-4 32 3v78H224Z" fill="url(#pw-water)" opacity="0.88"/>
+      <path d="M226 329c26-16 54 13 84-5 28-18 56 12 86-4" fill="none" stroke="#dcffff" stroke-width="6" stroke-linecap="round"/>
+
+      <!-- Huella protagonista con almohadilla anatómica -->
+      <g transform="translate(0 4)">
+        <g fill="#062847" opacity="0.22" transform="translate(3 5)">
+          <path d="M326 297c-15 0-33 17-33 32 0 12 10 19 20 17 6-1 9-3 13-3s7 2 13 3c10 2 20-5 20-17 0-15-18-32-33-32Z"/>
+          <ellipse cx="287" cy="287" rx="11.5" ry="16" transform="rotate(-28 287 287)"/>
+          <ellipse cx="311" cy="270" rx="11.5" ry="16" transform="rotate(-10 311 270)"/>
+          <ellipse cx="341" cy="270" rx="11.5" ry="16" transform="rotate(10 341 270)"/>
+          <ellipse cx="365" cy="287" rx="11.5" ry="16" transform="rotate(28 365 287)"/>
+        </g>
+        <g fill="#ef3d26" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">
+          <path d="M326 297c-15 0-33 17-33 32 0 12 10 19 20 17 6-1 9-3 13-3s7 2 13 3c10 2 20-5 20-17 0-15-18-32-33-32Z"/>
+          <ellipse cx="287" cy="287" rx="11.5" ry="16" transform="rotate(-28 287 287)"/>
+          <ellipse cx="311" cy="270" rx="11.5" ry="16" transform="rotate(-10 311 270)"/>
+          <ellipse cx="341" cy="270" rx="11.5" ry="16" transform="rotate(10 341 270)"/>
+          <ellipse cx="365" cy="287" rx="11.5" ry="16" transform="rotate(28 365 287)"/>
+        </g>
+        <!-- Brillo suave en almohadilla -->
+        <path d="M312 312c5-6 13-8 20-6" fill="none" stroke="#ffb39c" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+      </g>
+
+      <!-- Burbujas y destello de limpieza -->
+      <circle cx="268" cy="342" r="8" fill="#ffffff" opacity="0.8"/>
+      <circle cx="386" cy="336" r="10" fill="#e6ffff" opacity="0.76"/>
+      <circle cx="278" cy="252" r="5" fill="#ffffff" opacity="0.85"/>
+      <path d="M378 242q0 8-8 8 8 0 8 8 0-8 8-8-8 0-8-8Z" fill="#ffffff" opacity="0.92"/>
+    </g>
+
+    <!-- Reflejo de cristal y tirador visible -->
+    <path d="M248 266a84 84 0 0 1 92-52" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="round" opacity="0.54"/>
+    <path d="M426 268c8 14 8 46 0 60" fill="none" stroke="#09213b" stroke-width="11" stroke-linecap="round"/>
+    <path d="M426 268c8 14 8 46 0 60" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Zócalo inferior -->
+    <rect x="210" y="422" width="58" height="10" rx="5" fill="#09213b" opacity="0.8"/>
+    <rect x="394" y="420" width="44" height="14" rx="4" fill="#ffe6df" stroke="#09213b" stroke-width="3"/>
   </g>
 
-  <g transform="translate(96 354)">
-    <path d="M14 50h117v55H14z" fill="#16b9c6" stroke="#123b62" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M22 30h113v35H22z" fill="#ef4938" stroke="#123b62" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M34 10h98v35H34z" fill="#fff7d6" stroke="#123b62" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M49 25h56M35 47h68M28 68h74" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Cama mullida de mascota (reemplaza el bloque rígido anterior) -->
+  <g transform="translate(64 366)">
+    <!-- Borde mullido exterior -->
+    <path d="M14 54c0-28 24-44 68-44s68 16 68 44v26c0 10-8 16-18 16H32c-10 0-18-6-18-16Z" fill="#0b3157" stroke="#09213b" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Reborde acolchado coral -->
+    <path d="M22 48c0-20 20-30 60-30s60 10 60 30c0 14-14 22-60 22s-60-8-60-22Z" fill="#ef3d26" stroke="#09213b" stroke-width="4"/>
+    <!-- Cojín interior blanco suave -->
+    <ellipse cx="82" cy="48" rx="42" ry="15" fill="#ffffff" stroke="#09213b" stroke-width="3.5"/>
+    <!-- Escotadura frontal con huesito -->
+    <path d="M52 66c18 6 42 6 60 0" fill="none" stroke="#17c9d6" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#ffffff" stroke="#09213b" stroke-width="3" transform="translate(82 80)">
+      <rect x="-13" y="-4" width="26" height="8" rx="4"/>
+      <circle cx="-13" cy="-4.5" r="4.5"/><circle cx="-13" cy="4.5" r="4.5"/>
+      <circle cx="13" cy="-4.5" r="4.5"/><circle cx="13" cy="4.5" r="4.5"/>
+      <rect x="-12" y="-3" width="24" height="6" stroke="none"/>
+    </g>
   </g>
 
-  <g transform="translate(510 357)">
-    <path d="M10 35h58l9 70H1z" fill="#ffffff" stroke="#123b62" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M21 35V12c0-11 8-20 18-20s18 9 18 20v23" fill="#17c9d6" stroke="#123b62" stroke-width="7"/>
-    <path d="M20 63h38M18 82h43" stroke="#ef4938" stroke-width="6" stroke-linecap="round"/>
+  <!-- Botella de detergente higiénico Pet Care -->
+  <g transform="translate(502 330)">
+    <!-- Tapón coral -->
+    <rect x="26" y="4" width="28" height="16" rx="5" fill="#ef3d26" stroke="#09213b" stroke-width="4.5"/>
+    <path d="M31 12h18" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.65"/>
+    <!-- Cuerpo botella con asa integrada -->
+    <path d="M24 20h32l18 22c6 7 8 15 8 24v46c0 9-7 16-16 16H18c-9 0-16-7-16-16V58c0-11 4-20 12-27Z" fill="#17c9d6" stroke="#09213b" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Hueco ergonómico del asa -->
+    <path d="M57 44c8 6 11 14 11 26v14c0 5-4 8-8 8h-3V44Z" fill="#f4df18" stroke="#09213b" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Etiqueta blanca con huella -->
+    <rect x="12" y="54" width="38" height="54" rx="8" fill="#ffffff" stroke="#09213b" stroke-width="3.5"/>
+    <g fill="#ef3d26" transform="translate(31 82) scale(0.9)">
+      <circle cx="-8" cy="-8" r="3"/><circle cx="0" cy="-12" r="3"/><circle cx="8" cy="-8" r="3"/>
+      <path d="M0-4c-5.5 0-9 6-5 10 2.5 2.5 7.5 2.5 10 0 4-4 0.5-10-5-10Z"/>
+    </g>
+    <path d="M18 98h26" stroke="#17c9d6" stroke-width="3.5" stroke-linecap="round"/>
   </g>
 </svg>

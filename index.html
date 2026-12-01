@@ -16,18 +16,28 @@
     <meta property="og:url" content="https://lavanderia-miguel.vercel.app/" />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:image" content="https://lavanderia-miguel.vercel.app/assets/real/reforma-hero.webp" />
+    <meta property="og:image:width" content="1800" />
+    <meta property="og:image:height" content="1350" />
     <meta property="og:image:alt" content="Interior reformado de la lavandería Rayo Washing en Abrera" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rayo Washing | Lavandería autoservicio en Abrera" />
+    <meta
+      name="twitter:description"
+      content="Lavado, secado y lavadora específica para mascotas. Abierto todos los días de 8:00 a 22:00."
+    />
+    <meta name="twitter:image" content="https://lavanderia-miguel.vercel.app/assets/real/reforma-hero.webp" />
+    <meta name="twitter:image:alt" content="Interior reformado de la lavandería Rayo Washing en Abrera" />
     <title>Rayo Washing | Lavandería autoservicio en Abrera</title>
     <link rel="canonical" href="https://lavanderia-miguel.vercel.app/" />
-    <link rel="icon" href="assets/favicon.png" sizes="32x32" />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon.png?v=2" type="image/png" sizes="64x64" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=26" />
+    <link rel="stylesheet" href="styles.css?v=27" />
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
@@ -67,24 +77,24 @@
   <body>
     <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
 
-    <header class="site-header" id="inicio">
+    <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Rayo Washing, volver al inicio" data-i18n-aria="brand.aria">
         <span class="brand-mark" aria-hidden="true">
-          <img src="assets/icons/rayo-washing-brand-mark.svg?v=3" alt="" width="128" height="128" />
+          <img src="assets/icons/rayo-washing-brand-mark.svg?v=4" alt="" width="128" height="128" />
         </span>
         <span class="brand-text">
           <strong>Rayo Washing</strong>
-          <small>Autobugaderia · Abrera</small>
+          <small data-i18n="brand.tagline">Autoservicio · Abrera</small>
         </span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav class="main-nav" aria-label="Navegación principal" data-i18n-aria="nav.aria">
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal" data-i18n-aria="nav.aria">
         <a href="#precios" data-i18n="nav.prices">Precios</a>
         <a href="#servicios" data-i18n="nav.services">Servicios</a>
         <a href="#el-local" data-i18n="nav.local">El local</a>
@@ -125,17 +135,15 @@
     </header>
 
     <main id="contenido">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
         <div class="hero-media" aria-hidden="true">
-          <picture>
-            <img
-              src="assets/real/reforma-hero.webp"
-              alt=""
-              width="1800"
-              height="1350"
-              fetchpriority="high"
-            />
-          </picture>
+          <img
+            src="assets/real/reforma-hero.webp"
+            alt=""
+            width="1800"
+            height="1350"
+            fetchpriority="high"
+          />
         </div>
         <div class="hero-shade" aria-hidden="true"></div>
 
@@ -235,8 +243,17 @@
               <strong data-i18n="prices.dryerTitle">Seca más. Espera menos.</strong>
             </div>
             <p data-i18n-html="prices.dryerPrice"><b>2€</b> / 20 minutos</p>
-            <button type="button" class="dryer-poster-btn" data-lightbox-src="assets/real/cartel-secado-premium.webp" data-lightbox-alt="Cartel de secado premium con aroma" aria-label="Ampliar cartel de secado premium">
+            <button
+              type="button"
+              class="dryer-poster-btn"
+              data-lightbox-src="assets/real/cartel-secado-premium.webp"
+              data-lightbox-alt="Cartel de secado premium con aroma"
+              data-i18n-lbalt="prices.dryerPosterAlt"
+              aria-label="Ampliar cartel de secado premium"
+              data-i18n-aria="prices.dryerPosterAria"
+            >
               <img src="assets/real/cartel-secado-premium-mini.webp" alt="" width="252" height="358" loading="lazy" />
+              <span class="dryer-poster-badge" data-i18n="prices.dryerPosterCta">Ver cartel</span>
             </button>
           </div>
         </div>
@@ -253,7 +270,7 @@
             <article class="service-card">
               <span class="service-index">01</span>
               <div class="service-icon service-icon-wash" aria-hidden="true">
-                <img src="assets/icons/washing-machine.svg?v=2" alt="" width="680" height="520" loading="lazy" />
+                <img src="assets/icons/washing-machine.svg?v=3" alt="" width="680" height="520" loading="lazy" />
               </div>
               <div>
                 <h3 data-i18n="services.s1title">Lavado autoservicio</h3>
@@ -263,7 +280,7 @@
             <article class="service-card service-dark">
               <span class="service-index">02</span>
               <div class="service-icon service-icon-dry" aria-hidden="true">
-                <img src="assets/icons/dryer.svg?v=2" alt="" width="680" height="520" loading="lazy" />
+                <img src="assets/icons/dryer.svg?v=3" alt="" width="680" height="520" loading="lazy" />
               </div>
               <div>
                 <h3 data-i18n="services.s2title">Secado rápido</h3>
@@ -273,7 +290,7 @@
             <article class="service-card service-pet">
               <span class="service-index">03</span>
               <div class="service-icon service-icon-pet" aria-hidden="true">
-                <img src="assets/icons/pet-washer.svg?v=2" alt="" width="680" height="520" loading="lazy" />
+                <img src="assets/icons/pet-washer.svg?v=3" alt="" width="680" height="520" loading="lazy" />
               </div>
               <div>
                 <h3 data-i18n="services.s3title">Textiles de mascotas</h3>
@@ -287,16 +304,14 @@
       <section class="local-story" id="el-local" aria-labelledby="local-title">
         <div class="section-shell local-layout">
           <div class="local-main-image">
-            <picture>
-              <img
-                src="assets/real/reforma-maquinas-completa.webp"
-                alt="Interior reformado de Rayo Washing con lavadoras y secadoras"
-                data-i18n-alt="local.imgAlt"
-                width="1800"
-                height="1350"
-                loading="lazy"
-              />
-            </picture>
+            <img
+              src="assets/real/reforma-maquinas-completa.webp"
+              alt="Interior reformado de Rayo Washing con lavadoras y secadoras"
+              data-i18n-alt="local.imgAlt"
+              width="1800"
+              height="1350"
+              loading="lazy"
+            />
             <span data-i18n="local.tag">Local reformado</span>
           </div>
 
@@ -480,11 +495,11 @@
           <form class="contact-form" aria-label="Formulario de contacto por WhatsApp" data-i18n-aria="contact.formAria">
             <label>
               <span data-i18n="contact.name">Nombre</span>
-              <input type="text" name="nombre" placeholder="Tu nombre" data-i18n-placeholder="contact.namePh" required />
+              <input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre" data-i18n-placeholder="contact.namePh" required />
             </label>
             <label>
               <span data-i18n="contact.channel">Teléfono o email</span>
-              <input type="text" name="contacto" placeholder="Cómo contactarte" data-i18n-placeholder="contact.channelPh" required />
+              <input type="text" name="contacto" autocomplete="tel" placeholder="Cómo contactarte" data-i18n-placeholder="contact.channelPh" required />
             </label>
             <label class="form-message">
               <span data-i18n="contact.message">Mensaje</span>
@@ -501,7 +516,7 @@
       <div class="section-shell footer-layout">
         <a class="brand footer-brand" href="#inicio" aria-label="Rayo Washing, volver al inicio" data-i18n-aria="brand.aria">
           <span class="brand-mark" aria-hidden="true">
-            <img src="assets/icons/rayo-washing-brand-mark.svg?v=3" alt="" width="128" height="128" />
+            <img src="assets/icons/rayo-washing-brand-mark.svg?v=4" alt="" width="128" height="128" />
           </span>
           <span class="brand-text">
             <strong>Rayo Washing</strong>
@@ -541,16 +556,26 @@
       WhatsApp
     </a>
 
-    <div class="lightbox" aria-hidden="true">
+    <div
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Visor de imágenes"
+      data-i18n-aria="lightbox.dialogAria"
+      aria-hidden="true"
+    >
       <button class="lightbox-close" type="button" aria-label="Cerrar imagen ampliada" data-i18n-aria="lightbox.closeAria" data-i18n="lightbox.close">Cerrar</button>
       <button class="lightbox-nav lightbox-prev" type="button" aria-label="Ver imagen anterior" data-i18n-aria="lightbox.prevAria"></button>
       <div class="lightbox-stage">
-        <img alt="" />
-        <span class="lightbox-counter" aria-live="polite"></span>
+        <div class="lightbox-frame">
+          <img alt="" />
+          <span class="lightbox-counter" aria-live="polite"></span>
+        </div>
+        <p class="lightbox-caption" aria-live="polite"></p>
       </div>
       <button class="lightbox-nav lightbox-next" type="button" aria-label="Ver imagen siguiente" data-i18n-aria="lightbox.nextAria"></button>
     </div>
 
-    <script src="script.js?v=28"></script>
+    <script src="script.js?v=29"></script>
   </body>
 </html>

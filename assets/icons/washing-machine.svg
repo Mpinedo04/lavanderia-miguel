@@ -1,95 +1,188 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="wash-title wash-desc">
-  <title id="wash-title">Lavadora autoservicio</title>
-  <desc id="wash-desc">Lavadora frontal moderna con agua y burbujas en el tambor</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="wm-title wm-desc">
+  <title id="wm-title">Lavadora autoservicio profesional</title>
+  <desc id="wm-desc">Lavadora comercial frontal de alta capacidad con panel ozono, tambor inoxidable con agua en remolino y cesta de ropa limpia</desc>
   <defs>
-    <linearGradient id="wash-case" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.58" stop-color="#f7fbfd"/>
-      <stop offset="1" stop-color="#d8e7ef"/>
+    <linearGradient id="wm-body" x1="176" y1="48" x2="466" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="62%" stop-color="#f4f9fc"/>
+      <stop offset="100%" stop-color="#d6e5f0"/>
     </linearGradient>
-    <linearGradient id="wash-side" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c7dce8"/>
-      <stop offset="1" stop-color="#8db1c6"/>
+    <linearGradient id="wm-side" x1="466" y1="54" x2="514" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bdd4e3"/>
+      <stop offset="100%" stop-color="#7fa4bc"/>
     </linearGradient>
-    <linearGradient id="wash-panel" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#163d68"/>
-      <stop offset="1" stop-color="#0b6ba0"/>
+    <linearGradient id="wm-top" x1="184" y1="46" x2="508" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d9eaf5"/>
     </linearGradient>
-    <radialGradient id="wash-glass" cx="36%" cy="28%" r="78%">
-      <stop offset="0" stop-color="#bff7ff"/>
-      <stop offset="0.36" stop-color="#41cee8"/>
-      <stop offset="0.72" stop-color="#0785bb"/>
-      <stop offset="1" stop-color="#063963"/>
+    <linearGradient id="wm-fascia" x1="184" y1="62" x2="460" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2847"/>
+      <stop offset="55%" stop-color="#074a7e"/>
+      <stop offset="100%" stop-color="#0077c8"/>
+    </linearGradient>
+    <linearGradient id="wm-chrome" x1="212" y1="186" x2="436" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#b4cedf"/>
+      <stop offset="48%" stop-color="#f7fcff"/>
+      <stop offset="76%" stop-color="#7b9eb5"/>
+      <stop offset="100%" stop-color="#dbeaf3"/>
+    </linearGradient>
+    <radialGradient id="wm-drum-bg" cx="42%" cy="32%" r="74%">
+      <stop offset="0%" stop-color="#9cf4ff"/>
+      <stop offset="35%" stop-color="#2ac7e3"/>
+      <stop offset="74%" stop-color="#076ba6"/>
+      <stop offset="100%" stop-color="#052a4c"/>
     </radialGradient>
-    <linearGradient id="wash-water" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#72e7f5"/>
-      <stop offset="1" stop-color="#0ba4d2"/>
+    <linearGradient id="wm-water-deep" x1="230" y1="296" x2="416" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17c9d6"/>
+      <stop offset="100%" stop-color="#055894"/>
     </linearGradient>
-    <linearGradient id="wash-metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.28" stop-color="#a9c6d6"/>
-      <stop offset="0.55" stop-color="#f8fcff"/>
-      <stop offset="1" stop-color="#789aaf"/>
+    <linearGradient id="wm-water-top" x1="230" y1="312" x2="416" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8ffbff"/>
+      <stop offset="55%" stop-color="#22d3e2"/>
+      <stop offset="100%" stop-color="#068cc2"/>
     </linearGradient>
-    <clipPath id="wash-drum-clip">
-      <circle cx="329" cy="307" r="104"/>
+    <linearGradient id="wm-basket" x1="94" y1="364" x2="200" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfe4f0"/>
+    </linearGradient>
+    <clipPath id="wm-drum-clip">
+      <circle cx="322" cy="298" r="92"/>
     </clipPath>
-    <filter id="wash-shadow" x="-30%" y="-30%" width="160%" height="180%">
-      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#062946" flood-opacity="0.22"/>
-    </filter>
-    <filter id="wash-glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="11"/>
+    <filter id="wm-drop" x="-15%" y="-12%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#062848" flood-opacity="0.16"/>
     </filter>
   </defs>
 
-  <g opacity="0.42" fill="none" stroke="#17c9d6">
-    <circle cx="131" cy="124" r="17" stroke-width="4"/>
-    <circle cx="102" cy="197" r="9" stroke-width="3"/>
-    <circle cx="542" cy="154" r="13" stroke-width="4"/>
-    <circle cx="568" cy="96" r="7" stroke-width="3"/>
-    <circle cx="547" cy="368" r="19" stroke-width="4"/>
+  <!-- Entorno acuático y acentos O3 -->
+  <circle cx="332" cy="272" r="196" fill="#17c9d6" opacity="0.06"/>
+  <g fill="none" stroke="#17c9d6" stroke-linecap="round">
+    <circle cx="116" cy="140" r="18" stroke-width="3.5" opacity="0.48"/>
+    <circle cx="111" cy="134" r="4" fill="#ffffff" stroke="none" opacity="0.8"/>
+    <circle cx="92" cy="202" r="9" stroke-width="3" opacity="0.38"/>
+    <circle cx="554" cy="144" r="15" stroke-width="3.5" opacity="0.45"/>
+    <circle cx="582" cy="96" r="8" stroke-width="2.5" opacity="0.34"/>
+    <circle cx="566" cy="358" r="14" stroke-width="3" opacity="0.42"/>
   </g>
+  <path d="M542 204q0 12-12 12 12 0 12 12 0-12 12-12-12 0-12-12Z" fill="#17c9d6" opacity="0.58"/>
+  <path d="M132 256q0 9-9 9 9 0 9 9 0-9 9-9-9 0-9-9Z" fill="#0077c8" opacity="0.42"/>
 
-  <ellipse cx="342" cy="468" rx="171" ry="25" fill="#082f52" opacity="0.13"/>
-  <ellipse cx="328" cy="421" rx="128" ry="33" fill="#20cbe0" opacity="0.15" filter="url(#wash-glow)"/>
+  <!-- Sombra de apoyo -->
+  <ellipse cx="334" cy="466" rx="206" ry="22" fill="#072847" opacity="0.13"/>
+  <ellipse cx="342" cy="462" rx="164" ry="13" fill="#072847" opacity="0.14"/>
 
-  <g filter="url(#wash-shadow)">
-    <path d="M455 59 500 82v323l-45 38z" fill="url(#wash-side)" stroke="#153e68" stroke-width="8" stroke-linejoin="round"/>
-    <rect x="174" y="52" width="291" height="392" rx="25" fill="url(#wash-case)" stroke="#153e68" stroke-width="9"/>
-    <path d="M179 76c0-11 9-20 20-20h241c11 0 20 9 20 20v87H179z" fill="url(#wash-panel)"/>
-    <path d="M179 162h281" stroke="#153e68" stroke-width="9"/>
+  <!-- Cuerpo principal de lavadora -->
+  <g filter="url(#wm-drop)">
+    <!-- Patas niveladoras -->
+    <rect x="206" y="442" width="32" height="14" rx="5" fill="#0b2847"/>
+    <rect x="412" y="442" width="32" height="14" rx="5" fill="#0b2847"/>
+    <rect x="466" y="424" width="22" height="13" rx="4" fill="#0b2847"/>
 
-    <circle cx="219" cy="108" r="13" fill="#ef4b33" stroke="#ffffff" stroke-width="5"/>
-    <rect x="250" y="87" width="94" height="42" rx="8" fill="#071c31" stroke="#6adfeb" stroke-width="4"/>
-    <rect x="264" y="99" width="52" height="8" rx="4" fill="#24d2e2"/>
-    <rect x="264" y="113" width="32" height="5" rx="2.5" fill="#ffffff" opacity="0.55"/>
-    <circle cx="406" cy="108" r="24" fill="#f8fcff" stroke="#9fc1d3" stroke-width="5"/>
-    <path d="M406 108V91M406 108l13 8" fill="none" stroke="#153e68" stroke-width="6" stroke-linecap="round"/>
-    <circle cx="406" cy="108" r="5" fill="#ef4b33"/>
+    <!-- Lateral 3/4 sin escalón en esquina superior -->
+    <path d="M446 49 508 72v336l-54 37Z" fill="url(#wm-side)" stroke="#0b2847" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M476 102v274" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
 
-    <circle cx="329" cy="307" r="127" fill="url(#wash-metal)" stroke="#153e68" stroke-width="8"/>
-    <circle cx="329" cy="307" r="110" fill="#092f53" stroke="#ffffff" stroke-width="6"/>
-    <circle cx="329" cy="307" r="102" fill="url(#wash-glass)"/>
+    <!-- Chasis frontal -->
+    <rect x="176" y="48" width="290" height="398" rx="24" fill="url(#wm-body)" stroke="#0b2847" stroke-width="5.5"/>
+    <path d="M198 53h246" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
 
-    <g clip-path="url(#wash-drum-clip)">
-      <path d="M213 325c31-28 60 17 91-7 33-26 63 20 99-4 23-16 40-5 48 5v105H204z" fill="url(#wash-water)"/>
-      <path d="M208 333c32-28 61 16 94-8 34-25 65 18 101-4 20-13 37-6 48 5" fill="none" stroke="#c6fbff" stroke-width="8" stroke-linecap="round"/>
-      <path d="M242 244c27-29 70-43 109-32" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.52"/>
-      <circle cx="273" cy="289" r="11" fill="#e9ffff" opacity="0.92"/>
-      <circle cx="305" cy="262" r="7" fill="#e9ffff" opacity="0.82"/>
-      <circle cx="361" cy="282" r="13" fill="#e9ffff" opacity="0.74"/>
-      <circle cx="387" cy="312" r="6" fill="#ffffff" opacity="0.8"/>
+    <!-- Panel de mandos -->
+    <path d="M179 72c0-12 10-21 22-21h240c12 0 22 9 22 21v78H179Z" fill="url(#wm-fascia)"/>
+    <path d="M179 150h284" stroke="#0b2847" stroke-width="5"/>
+
+    <!-- Cajetín de jabón y suavizante -->
+    <rect x="196" y="72" width="76" height="58" rx="10" fill="#0d3b66" stroke="#4ccfe0" stroke-width="2.2" stroke-opacity="0.65"/>
+    <rect x="212" y="109" width="44" height="7" rx="3.5" fill="#9cf4ff"/>
+    <path d="M234 79v22" stroke="#4ccfe0" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+    <circle cx="215" cy="90" r="5" fill="#17c9d6" opacity="0.9"/>
+    <circle cx="250" cy="87" r="4" fill="#ffffff" opacity="0.82"/>
+    <circle cx="258" cy="95" r="2.8" fill="#7ff7ff" opacity="0.78"/>
+
+    <!-- Display digital LED O3 -->
+    <rect x="286" y="74" width="96" height="54" rx="10" fill="#061729" stroke="#28d4e3" stroke-width="2.5"/>
+    <text x="301" y="101" fill="#6ef7ff" font-family="Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.5">O₃</text>
+    <rect x="331" y="88" width="38" height="6" rx="3" fill="#17c9d6"/>
+    <rect x="331" y="99" width="26" height="5" rx="2.5" fill="#ffffff" opacity="0.45"/>
+    <circle cx="303" cy="115" r="3.5" fill="#17c9d6"/>
+    <circle cx="316" cy="115" r="3.5" fill="#f4df18"/>
+    <circle cx="329" cy="115" r="3.5" fill="#ffffff" opacity="0.4"/>
+    <rect x="342" y="112" width="27" height="6" rx="3" fill="#ef3d26"/>
+
+    <!-- Dial selector metálico -->
+    <circle cx="422" cy="101" r="26" fill="#06223e" stroke="#45d2e3" stroke-width="2" stroke-dasharray="3 6"/>
+    <circle cx="422" cy="101" r="20" fill="url(#wm-chrome)" stroke="#0b2847" stroke-width="3"/>
+    <circle cx="422" cy="101" r="13" fill="#f7fcff" stroke="#9ab8ca" stroke-width="1.5"/>
+    <path d="M422 101 431 92" stroke="#ef3d26" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="422" cy="101" r="3.5" fill="#0b2847"/>
+
+    <!-- Bisagra izquierda -->
+    <rect x="196" y="274" width="16" height="48" rx="6" fill="#a8c3d4" stroke="#0b2847" stroke-width="4"/>
+
+    <!-- Escotilla y cristal del tambor -->
+    <circle cx="322" cy="298" r="118" fill="url(#wm-chrome)" stroke="#0b2847" stroke-width="5.5"/>
+    <path d="M236 226a108 108 0 0 1 138-20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.78"/>
+    <circle cx="322" cy="298" r="99" fill="#082745" stroke="#ffffff" stroke-width="3.5" stroke-opacity="0.75"/>
+    <circle cx="322" cy="298" r="92" fill="url(#wm-drum-bg)"/>
+
+    <!-- Interior del tambor -->
+    <g clip-path="url(#wm-drum-clip)">
+      <!-- Fondo metálico perforado y palas agitadoras -->
+      <g fill="#ffffff" opacity="0.16">
+        <circle cx="288" cy="258" r="3.5"/><circle cx="312" cy="248" r="3.5"/><circle cx="338" cy="248" r="3.5"/><circle cx="362" cy="258" r="3.5"/>
+        <circle cx="276" cy="282" r="3.5"/><circle cx="302" cy="274" r="3.5"/><circle cx="328" cy="274" r="3.5"/><circle cx="354" cy="280" r="3.5"/><circle cx="374" cy="286" r="3.5"/>
+      </g>
+      <path d="M312 204h20l-4 28h-12Z" fill="#052f55" opacity="0.38"/>
+      <path d="M232 316l22-14 8 16-24 12Z" fill="#052f55" opacity="0.32"/>
+      <path d="M412 316l-22-14-8 16 24 12Z" fill="#052f55" opacity="0.32"/>
+
+      <!-- Prendas girando dentro del agua -->
+      <path d="M254 328c16-30 50-38 78-16 14 11 32 14 54 0 8 24-4 60-36 74-36 16-86 2-96-58Z" fill="#ffffff" opacity="0.24"/>
+      <path d="M268 338c20-20 44-16 66 2 18 14 38 12 56-4-4 32-28 52-64 52-34 0-52-18-58-50Z" fill="#f4df18" opacity="0.28"/>
+
+      <!-- Olas dinámicas y espuma -->
+      <path d="M220 314c28-22 56 16 86-6 30-22 58 14 88-6 14-9 24-6 34 2v96H220Z" fill="url(#wm-water-deep)"/>
+      <path d="M220 330c30-22 58 16 90-6 32-22 60 15 92-5 10-6 18-4 26 2v80H220Z" fill="url(#wm-water-top)"/>
+      <path d="M224 316c26-20 54 15 84-6 28-20 56 14 86-5" fill="none" stroke="#d8feff" stroke-width="7" stroke-linecap="round"/>
+      <path d="M230 334c26-16 54 14 84-4 28-17 56 12 82-3" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+
+      <!-- Burbujas interiores -->
+      <circle cx="272" cy="276" r="10" fill="#e8ffff" opacity="0.9"/>
+      <circle cx="269" cy="273" r="3" fill="#ffffff"/>
+      <circle cx="302" cy="256" r="6" fill="#ffffff" opacity="0.82"/>
+      <circle cx="364" cy="274" r="12" fill="#d8feff" opacity="0.76"/>
+      <circle cx="360" cy="270" r="3.5" fill="#ffffff"/>
+      <circle cx="384" cy="304" r="5.5" fill="#ffffff" opacity="0.85"/>
+      <circle cx="288" cy="356" r="6" fill="#ffffff" opacity="0.55"/>
+      <circle cx="348" cy="364" r="8" fill="#ffffff" opacity="0.48"/>
     </g>
 
-    <path d="M238 273c17-45 62-74 108-70" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.56"/>
-    <rect x="210" y="414" width="55" height="11" rx="5.5" fill="#153e68" opacity="0.85"/>
-    <rect x="393" y="414" width="37" height="11" rx="5.5" fill="#153e68" opacity="0.85"/>
+    <!-- Reflejos del cristal y tirador cromado visible -->
+    <path d="M244 268a84 84 0 0 1 92-54" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.56"/>
+    <path d="M356 221a84 84 0 0 1 20 12" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+    <path d="M422 268c8 14 8 46 0 60" fill="none" stroke="#0b2847" stroke-width="11" stroke-linecap="round"/>
+    <path d="M422 268c8 14 8 46 0 60" fill="none" stroke="#eef8ff" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Zócalo inferior y tapa filtro -->
+    <path d="M180 412h282" stroke="#0b2847" stroke-width="2.5" opacity="0.18"/>
+    <rect x="206" y="422" width="60" height="10" rx="5" fill="#0b2847" opacity="0.75"/>
+    <rect x="394" y="420" width="44" height="14" rx="4" fill="#d5e5f0" stroke="#0b2847" stroke-width="3"/>
   </g>
 
-  <g transform="translate(111 344)">
-    <path d="M16 28h79l-9 78H25z" fill="#ffffff" stroke="#153e68" stroke-width="7" stroke-linejoin="round"/>
-    <path d="M9 28h94" stroke="#153e68" stroke-width="8" stroke-linecap="round"/>
-    <path d="M31 28c3-22 14-33 25-33s22 11 25 33" fill="none" stroke="#153e68" stroke-width="7"/>
-    <path d="M34 55h50M31 74h51M29 92h50" stroke="#17c9d6" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  <!-- Cesta de ropa limpia doblada -->
+  <g transform="translate(88 338)">
+    <!-- Prendas sobresaliendo -->
+    <path d="M24 38c4-22 22-34 42-24 14-14 38-8 44 10 12 2 18 10 18 18H20Z" fill="#17c9d6" stroke="#0b2847" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M40 38c6-16 24-22 40-10 12-6 26 0 30 10Z" fill="#f4df18" stroke="#0b2847" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M32 38c8-10 24-12 36-2h-36Z" fill="#ffffff" opacity="0.7"/>
+    <!-- Cuerpo cesta -->
+    <path d="M14 40h116l-13 76H27Z" fill="url(#wm-basket)" stroke="#0b2847" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="8" y="34" width="128" height="14" rx="7" fill="#ffffff" stroke="#0b2847" stroke-width="5"/>
+    <!-- Ranuras ventiladas -->
+    <rect x="34" y="60" width="22" height="8" rx="4" fill="#0077c8" opacity="0.72"/>
+    <rect x="64" y="60" width="22" height="8" rx="4" fill="#17c9d6" opacity="0.85"/>
+    <rect x="94" y="60" width="18" height="8" rx="4" fill="#0077c8" opacity="0.72"/>
+    <rect x="38" y="78" width="24" height="8" rx="4" fill="#17c9d6" opacity="0.85"/>
+    <rect x="70" y="78" width="24" height="8" rx="4" fill="#0077c8" opacity="0.72"/>
+    <rect x="44" y="96" width="56" height="7" rx="3.5" fill="#0b2847" opacity="0.22"/>
   </g>
 </svg>
